@@ -48,7 +48,7 @@ pip install TwitchDev 명령어를 이용하여 TwitchDev 를 설치할 수 있�
 
 <br><h2><code>TwitchGQL = TwitchDev.GQL()</code></h2>
 트위치 GQL API 와 관련된 클래스 입니다.<br>
-* <code>.PlaybackAccessToken(self, login="", vodID="")</code> : PlaybackAccessToken 을 발급합니다. (GQL)<br>
+* <code>.PlaybackAccessToken(self, login="", vodID="")</code> : PlaybackAccessToken 을 발급합니다.<br>
 * <code>.StreamPlayback(self, login)</code> : PlaybackAccessToken 을 발급하여 생방송 m3u8을 가져옵니다. (->text)<br>
 * <code>.VideoPlayback(self ,vodID)</code> : PlaybackAccessToken 을 발급하여 다시보기 m3u8을 가져옵니다. (->text)<br>
 * <code>.HomeTrackQuery(self,login)</code> : HomeTrackQuery 정보를 가져옵니다. (GQL)<br>
