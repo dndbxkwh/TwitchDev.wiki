@@ -12,8 +12,7 @@ pip install TwitchDev 명령어를 이용하여 TwitchDev 를 설치할 수 있�
 * <code>.RevokingAccessTokens(self, client_id, token)</code> : 토큰을 제거합니다.<br>
 * <code>.ValidatingRequests(self, token)</code> : 토큰을 검증합니다.<br>
 * <code>.UserInfo(self, token)</code> : 토큰의 유저 정보를 확인합니다.<br>
-* <code>.delete_token(self, token)</code> : 토큰을 제거합니다. (토큰을 검증하여 얻은 클라이언트id로 토큰을 제거합니다.)<br>
-* <code>.message</code> : message<br><br>
+* <code>.delete_token(self, token)</code> : 토큰을 제거합니다. (토큰을 검증하여 얻은 클라이언트id로 토큰을 제거합니다.)<br><br>
 
 
 <br><h2><code>TwitchAPI = TwitchDev.API(token='', client_id='',client_secret='')</code></h2>
